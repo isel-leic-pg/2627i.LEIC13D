@@ -1,4 +1,4 @@
-// Programação (PG) — Aula 13: CanvasLib, interação  (exercícios: seguir o rato e refletir nas paredes)
+// Programação (PG) — Aula 12: CanvasLib, interação  (exercícios: seguir o rato e refletir nas paredes)
 // Completar as funções marcadas com TODO. Cada uma devolve, para já, um valor fixo para o ficheiro compilar.
 // O main começa por mostrar na consola, para cada exercício, o valor esperado e o valor obtido,
 // e depois abre a janela: a cara só segue o rato e as caixas só andam quando as funções estiverem feitas.

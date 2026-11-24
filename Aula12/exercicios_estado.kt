@@ -1,4 +1,4 @@
-// Programação (PG) — Aula 13: CanvasLib, interação  (exercícios)
+// Programação (PG) — Aula 12: CanvasLib, interação  (exercícios)
 // Completar as funções marcadas com TODO. Cada uma devolve, para já, um valor fixo para o ficheiro compilar.
 // O main começa por mostrar na consola, para cada exercício, o valor esperado e o valor obtido,
 // e depois abre a janela: o ponto só ganha vida quando as funções estiverem feitas.
