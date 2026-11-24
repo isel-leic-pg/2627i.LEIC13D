@@ -28,3 +28,7 @@ replay_pid*
 
 # Kotlin compiler output (kotlinc)
 *.kotlin_module
+
+# Kotlin Toolchain (projetos Aula13/elevador e Aula15-Hero): pasta de compilação e configuração do IntelliJ
+build/
+.idea/
